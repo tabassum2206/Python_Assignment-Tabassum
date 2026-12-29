@@ -1,13 +1,9 @@
-# Write data to a file
-file = open("student.txt", "w")
-file.write("Name: Tabassum\n")
-file.write("Department: CST\n")
+file = open("data.txt", "w")
+file.write("Python Programming")
 file.close()
 
-file = open("student.txt", "a")
-file.write("Semester: 3rd\n")
+file = open("data.txt", "a")
+file.write("File Handling")
 file.close()
 
-file = open("student.txt", "r")
-print(file.read())
-file.close()
+print("Data written and appended successfully.")
